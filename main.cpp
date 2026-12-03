@@ -13,15 +13,6 @@ void triangular_number() {
     (void)tri;
 }
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 void digit_product() {
     int n = 2345;
     int product = 1;
@@ -48,21 +39,20 @@ void gcd_triple() {
 }
 
 extern "C" int brisk_prism();
-extern "C" void mellow_harbor();
-extern "C" void hidden_meadow();
-extern "C" void hidden_harbor();
-extern "C" void golden_ember();
+extern "C" void verdant_grove();
+extern "C" void still_compass();
+extern "C" void misty_thorn();
+extern "C" void quiet_maple();
 
 int main() {
     count_down();
     triangular_number();
-    divisor_count();
     digit_product();
     bit_flip();
     gcd_triple();
-    mellow_harbor();
-    hidden_meadow();
-    hidden_harbor();
-    golden_ember();
+    verdant_grove();
+    still_compass();
+    misty_thorn();
+    quiet_maple();
     return brisk_prism();
 }
