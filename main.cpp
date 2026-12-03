@@ -38,11 +38,26 @@ void gcd_triple() {
     (void)g;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
 extern "C" int brisk_prism();
-extern "C" void verdant_grove();
-extern "C" void still_compass();
-extern "C" void misty_thorn();
-extern "C" void quiet_maple();
+extern "C" void lunar_harbor();
+extern "C" void ivory_summit();
 
 int main() {
     count_down();
@@ -50,9 +65,9 @@ int main() {
     digit_product();
     bit_flip();
     gcd_triple();
-    verdant_grove();
-    still_compass();
-    misty_thorn();
-    quiet_maple();
+    divisor_count();
+    pick_max();
+    lunar_harbor();
+    ivory_summit();
     return brisk_prism();
 }
