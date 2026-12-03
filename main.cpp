@@ -32,20 +32,37 @@ void digit_product() {
     (void)product;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int brisk_prism();
-extern "C" void calm_compass();
-extern "C" void hidden_maple();
-extern "C" void bright_marble();
-extern "C" void cedar_willow();
+extern "C" void mellow_harbor();
+extern "C" void hidden_meadow();
+extern "C" void hidden_harbor();
+extern "C" void golden_ember();
 
 int main() {
     count_down();
     triangular_number();
     divisor_count();
     digit_product();
-    calm_compass();
-    hidden_maple();
-    bright_marble();
-    cedar_willow();
+    bit_flip();
+    gcd_triple();
+    mellow_harbor();
+    hidden_meadow();
+    hidden_harbor();
+    golden_ember();
     return brisk_prism();
 }
